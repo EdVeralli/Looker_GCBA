@@ -1,0 +1,7 @@
+
+Looker Testigo que unifica /gcba_historico con las demas urls.
+
+https://datastudio.google.com/reporting/5a050d7e-16a6-4cc9-b74d-b4831f26da8e/page/QdOGC
+
+REGEXP_REPLACE(Ruta de la página + cadena de consulta, "^/gcaba_historico", "")
+
