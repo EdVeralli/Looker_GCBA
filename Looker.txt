@@ -5,3 +5,7 @@ https://datastudio.google.com/reporting/5a050d7e-16a6-4cc9-b74d-b4831f26da8e/pag
 
 REGEXP_REPLACE(Ruta de la página + cadena de consulta, "^/gcaba_historico", "")
 
+
+Looker Testigo SubDominios
+https://datastudio.google.com/u/0/reporting/51080256-198c-4c7a-a76f-c77976f3aaea/page/QdOGC/edit
+
